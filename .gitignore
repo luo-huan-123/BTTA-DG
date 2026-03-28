@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.venv/
+venv/
+env/
+
+# Jupyter / IDE
+.idea/
+.vscode/
+*.ipynb_checkpoints/
+
+# Data & checkpoints (large / local)
+data/
+*.npy
+baseline_SincAdaptNet_*/
+*.pkl
+*.pth
+*.pt
+
+# Outputs
+*.xlsx
+wandb/
+
+# OS
+.DS_Store
+Thumbs.db
